@@ -1,0 +1,6 @@
+{
+  "name": "مدينة القهوة",
+  "description": "الموقع الرسمي لـ مدينة القهوة - استكشف أسعار البن الفاخر وحبوب القهوة المختصة، وصمم خلطتك الخاصة بكل سهولة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
